@@ -23,4 +23,4 @@ This is a fork of [the original course repository](https://github.com/rodrigoalu
 
 The exercise demonstrates browser-based number guessing, JavaScript functions, DOM updates, attempt counting and game reset. Open `index.html` in a browser; the external ResponsiveVoice dependency may require internet access.
 
-**Known issue in this fork:** the JavaScript random-number limit is currently 100, while the interface and prompt specify 1–10. The original code is preserved for learning; those ranges should be aligned before treating the game as a finished application.
+**Range consistency:** the random-number limit, interface and initial prompt now use 1–10. This small corrective change was made with AI assistance; the original project and credits are retained.
